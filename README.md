@@ -1,5 +1,11 @@
 # fusion360-parametric-parts
 
+**Fusion 360 parts from a handful of parameters, with the engineering checked before anything is modelled:** a helical planetary gear set, a flexure gripper and a snap-fit housing, plus draft, STEP and STL check tools.
+
+![Gear stage of the 16:1 gearbox](images/gearbox_gear_stage.jpg)
+
+Try one: in Fusion press **Shift+S**, click **+** next to *My Scripts*, pick the `planetary_gearset` folder and click **Run**.
+
 Autodesk Fusion API scripts that generate mechanical parts from a handful of
 parameters, check the engineering before they model anything, and then measure
 the result to confirm it matches the numbers it was built from. There are also
@@ -19,8 +25,6 @@ runs.
 ---
 
 ## Planetary gear set
-
-![Gear stage of the 16:1 gearbox](images/gearbox_gear_stage.jpg)
 
 *The gear stage of the 16:1 NEMA 17 gearbox these gears were designed for, as a
 Fusion render. The carriers, pins, bearings and housing are separate parts; the
